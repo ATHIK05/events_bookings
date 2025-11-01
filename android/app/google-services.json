@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "884715034165",
+    "project_id": "eventsbookings-68e59",
+    "storage_bucket": "eventsbookings-68e59.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:884715034165:android:fe05d4c95b5167b08e437c",
+        "android_client_info": {
+          "package_name": "com.example.events_bookings"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "884715034165-ep5afn0v7tj80r8m4015390b0jm7jt6g.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.events_bookings",
+            "certificate_hash": "c0f3cb53b0387a16b3b14d9f270a16af94869821"
+          }
+        },
+        {
+          "client_id": "884715034165-nv2lb40sj23cpdp7kk2losmrh1lsndhr.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCOT3zugeLp9MYrfi3OYaMG8Oe_gq7Vauw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "884715034165-nv2lb40sj23cpdp7kk2losmrh1lsndhr.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "884715034165-olv3q757n73feh2va8betm9khaha58si.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.eventsBookings"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
